@@ -1,3 +1,20 @@
+//Documentation Section
+
+/*
+File Name : Lab 30
+Author : Hamza Alsayed Almradny
+Version : V.1
+Purpose : Print the Floyd's Triangle.
+Date : 24/7/2025
+*/
+
+
+
+
+
+
+
+
 #include <iostream>
 using namespace std;
 
